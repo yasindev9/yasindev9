@@ -17,9 +17,9 @@ Building .NET backend systems and Python machine learning / computer vision solu
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,python,postgres&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,python,postgres&theme=light" />
-  <img height="48" src="https://skillicons.dev/icons?i=cs,dotnet,python,postgres&theme=dark" alt="Core Focus: C#, .NET, Python, PostgreSQL" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpython%2Cpostgres&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpython%2Cpostgres&theme=light" />
+  <img height="48" src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpython%2Cpostgres&theme=dark" alt="Core Focus: C#, .NET, Python, PostgreSQL" />
 </picture>
 
 </div>
@@ -29,9 +29,9 @@ Building .NET backend systems and Python machine learning / computer vision solu
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,supabase,react,ts,docker,nginx,fastapi,scikitlearn,opencv,cpp&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,supabase,react,ts,docker,nginx,fastapi,scikitlearn,opencv,cpp&theme=light" />
-  <img height="34" src="https://skillicons.dev/icons?i=flutter,supabase,react,ts,docker,nginx,fastapi,scikitlearn,opencv,cpp&theme=dark" alt="Also worked with: Flutter, Supabase, React, TypeScript, Docker, Nginx, FastAPI, Scikit-Learn, OpenCV, C++" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Csupabase%2Creact%2Cts%2Cdocker%2Cnginx%2Cfastapi%2Cscikitlearn%2Copencv%2Ccpp&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter%2Csupabase%2Creact%2Cts%2Cdocker%2Cnginx%2Cfastapi%2Cscikitlearn%2Copencv%2Ccpp&theme=light" />
+  <img height="34" src="https://skillicons.dev/icons?i=flutter%2Csupabase%2Creact%2Cts%2Cdocker%2Cnginx%2Cfastapi%2Cscikitlearn%2Copencv%2Ccpp&theme=dark" alt="Also worked with: Flutter, Supabase, React, TypeScript, Docker, Nginx, FastAPI, Scikit-Learn, OpenCV, C++" />
 </picture>
 
 </div>
